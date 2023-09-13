@@ -58,6 +58,15 @@ To maintain the quality and usefulness of the Flutter Notes Dart Notes Repositor
 
 To start using the repository, developers can clone or fork the repository from the GitHub repository (provide link here) and explore the content.
 
+## Projects
+
+#Calculator
+![Calculator Design](https://github.com/rajendrapacharne/Flutter-Notes/assets/69509779/082bcc71-7ffd-459e-8d7f-729e70df699f)
+
+#Dice Roll 
+![image](https://github.com/rajendrapacharne/Flutter-Notes/assets/69509779/3429f93c-2a93-4ab0-8c4c-fc2545dc5154)
+
+
 ## Community and Support
 
 The Flutter Notes Dart Notes Repository is supported by an active community of Flutter and Dart enthusiasts. Developers are encouraged to engage in discussions, ask questions, and seek help on related topics through community forums, social media, and developer meetups.
